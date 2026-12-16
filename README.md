@@ -108,7 +108,6 @@ Dasturda quyidagi menyu bo'lsin:
 5. Kitobni tahrirlash
 6. Kitobni ijaraga berish
 7. Kitobni qaytarish
-8. Kitoblar statistikasini ko'rish
 0. Chiqish
 ==============================
 
